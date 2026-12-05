@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
   "engineVersion": "0.5.8",
-  "generatedAtMs": 1796438209540,
-  "generatedAt": "2026-12-05T02:36:49.540Z",
-  "officialCount": 259,
+  "generatedAtMs": 1796438397221,
+  "generatedAt": "2026-12-05T02:39:57.221Z",
+  "officialCount": 260,
   "entries": [
+    {
+      "entryNumber": 260,
+      "winnerDisplayName": "turtlez321123",
+      "episode": "YCTF-0032",
+      "confirmedAtMs": 1796438397186,
+      "confirmedAt": "2026-12-05T02:39:57.186Z"
+    },
     {
       "entryNumber": 259,
       "winnerDisplayName": "turtlez321123",
