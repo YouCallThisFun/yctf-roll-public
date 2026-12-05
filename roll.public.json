@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
   "engineVersion": "0.5.8",
-  "generatedAtMs": 1796440799144,
-  "generatedAt": "2026-12-05T03:19:59.144Z",
-  "officialCount": 269,
+  "generatedAtMs": 1796441078758,
+  "generatedAt": "2026-12-05T03:24:38.758Z",
+  "officialCount": 270,
   "entries": [
+    {
+      "entryNumber": 270,
+      "winnerDisplayName": "ModestlyMiles",
+      "episode": "YCTF-0032",
+      "confirmedAtMs": 1796441078721,
+      "confirmedAt": "2026-12-05T03:24:38.721Z"
+    },
     {
       "entryNumber": 269,
       "winnerDisplayName": "turtlez321123",
