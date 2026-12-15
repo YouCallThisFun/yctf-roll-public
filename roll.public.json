@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
   "engineVersion": "0.5.8",
-  "generatedAtMs": 1797304669606,
-  "generatedAt": "2026-12-15T03:17:49.606Z",
-  "officialCount": 307,
+  "generatedAtMs": 1797304809802,
+  "generatedAt": "2026-12-15T03:20:09.802Z",
+  "officialCount": 308,
   "entries": [
+    {
+      "entryNumber": 308,
+      "winnerDisplayName": "BrownPantsGaming",
+      "episode": "YCTF-0035",
+      "confirmedAtMs": 1797304809726,
+      "confirmedAt": "2026-12-15T03:20:09.726Z"
+    },
     {
       "entryNumber": 307,
       "winnerDisplayName": "turtlez321123",
