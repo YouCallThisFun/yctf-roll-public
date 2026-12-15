@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
   "engineVersion": "0.5.8",
-  "generatedAtMs": 1797302640773,
-  "generatedAt": "2026-12-15T02:44:00.773Z",
-  "officialCount": 299,
+  "generatedAtMs": 1797302917983,
+  "generatedAt": "2026-12-15T02:48:37.983Z",
+  "officialCount": 300,
   "entries": [
+    {
+      "entryNumber": 300,
+      "winnerDisplayName": "TheyCallMeLiti",
+      "episode": "YCTF-0035",
+      "confirmedAtMs": 1797302917938,
+      "confirmedAt": "2026-12-15T02:48:37.938Z"
+    },
     {
       "entryNumber": 299,
       "winnerDisplayName": "TheyCallMeLiti",
