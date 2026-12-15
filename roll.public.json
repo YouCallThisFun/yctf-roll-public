@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
   "engineVersion": "0.5.8",
-  "generatedAtMs": 1797300472677,
-  "generatedAt": "2026-12-15T02:07:52.677Z",
-  "officialCount": 295,
+  "generatedAtMs": 1797301450668,
+  "generatedAt": "2026-12-15T02:24:10.668Z",
+  "officialCount": 296,
   "entries": [
+    {
+      "entryNumber": 296,
+      "winnerDisplayName": "TheyCallMeLiti",
+      "episode": "YCTF-0035",
+      "confirmedAtMs": 1797301450637,
+      "confirmedAt": "2026-12-15T02:24:10.637Z"
+    },
     {
       "entryNumber": 295,
       "winnerDisplayName": "turtlez321123",
