@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
   "engineVersion": "0.5.8",
-  "generatedAtMs": 1797647967831,
-  "generatedAt": "2026-12-19T02:39:27.831Z",
-  "officialCount": 320,
+  "generatedAtMs": 1797648290508,
+  "generatedAt": "2026-12-19T02:44:50.508Z",
+  "officialCount": 321,
   "entries": [
+    {
+      "entryNumber": 321,
+      "winnerDisplayName": "purplemonkeyshorts",
+      "episode": "YCTF-0036",
+      "confirmedAtMs": 1797648290471,
+      "confirmedAt": "2026-12-19T02:44:50.471Z"
+    },
     {
       "entryNumber": 320,
       "winnerDisplayName": "BrownPantsGaming",
