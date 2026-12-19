@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
   "engineVersion": "0.5.8",
-  "generatedAtMs": 1797649748726,
-  "generatedAt": "2026-12-19T03:09:08.726Z",
-  "officialCount": 329,
+  "generatedAtMs": 1797649969983,
+  "generatedAt": "2026-12-19T03:12:49.983Z",
+  "officialCount": 330,
   "entries": [
+    {
+      "entryNumber": 330,
+      "winnerDisplayName": "turtlez321123",
+      "episode": "YCTF-0036",
+      "confirmedAtMs": 1797649969946,
+      "confirmedAt": "2026-12-19T03:12:49.946Z"
+    },
     {
       "entryNumber": 329,
       "winnerDisplayName": "purplemonkeyshorts",
