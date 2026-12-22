@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
   "engineVersion": "0.5.8",
-  "generatedAtMs": 1797906602838,
-  "generatedAt": "2026-12-22T02:30:02.838Z",
-  "officialCount": 335,
+  "generatedAtMs": 1797906830942,
+  "generatedAt": "2026-12-22T02:33:50.942Z",
+  "officialCount": 336,
   "entries": [
+    {
+      "entryNumber": 336,
+      "winnerDisplayName": "rocketcitykitty",
+      "episode": "YCTF-0036",
+      "confirmedAtMs": 1797906830903,
+      "confirmedAt": "2026-12-22T02:33:50.903Z"
+    },
     {
       "entryNumber": 335,
       "winnerDisplayName": "rocketcitykitty",
